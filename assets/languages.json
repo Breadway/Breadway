@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10 19:35 UTC",
+  "generated_at": "2026-12-11 20:48 UTC",
   "repositories": 75,
   "languages_counted": 38,
-  "total_code": 693702,
+  "total_code": 694359,
   "languages": [
     {
       "name": "Rust",
@@ -10,7 +10,7 @@
       "comments": 16427,
       "blanks": 35150,
       "files": 1365,
-      "percent": 57.81257658187522
+      "percent": 57.757874528882034
     },
     {
       "name": "Python",
@@ -18,15 +18,15 @@
       "comments": 1618,
       "blanks": 8283,
       "files": 307,
-      "percent": 10.695370634652921
+      "percent": 10.685250713247758
     },
     {
       "name": "Go",
-      "code": 40791,
-      "comments": 4407,
-      "blanks": 3519,
-      "files": 292,
-      "percent": 5.88019062940571
+      "code": 41448,
+      "comments": 4547,
+      "blanks": 3553,
+      "files": 294,
+      "percent": 5.969246456083956
     },
     {
       "name": "JavaScript",
@@ -34,7 +34,7 @@
       "comments": 1772,
       "blanks": 1899,
       "files": 215,
-      "percent": 4.658484478926109
+      "percent": 4.654076637589489
     },
     {
       "name": "Dart",
@@ -42,7 +42,7 @@
       "comments": 407,
       "blanks": 1236,
       "files": 55,
-      "percent": 2.9110482599156406
+      "percent": 2.9082938364736397
     },
     {
       "name": "Lua",
@@ -50,7 +50,7 @@
       "comments": 1528,
       "blanks": 1072,
       "files": 68,
-      "percent": 2.397715445537133
+      "percent": 2.395446735766369
     },
     {
       "name": "CSS",
@@ -58,7 +58,7 @@
       "comments": 292,
       "blanks": 3291,
       "files": 25,
-      "percent": 2.3726326289963127
+      "percent": 2.370387652496763
     },
     {
       "name": "Shell",
@@ -66,7 +66,7 @@
       "comments": 2927,
       "blanks": 1360,
       "files": 150,
-      "percent": 1.7474362190104686
+      "percent": 1.7457828011158492
     },
     {
       "name": "Svelte",
@@ -74,7 +74,7 @@
       "comments": 20,
       "blanks": 502,
       "files": 174,
-      "percent": 1.6884771847277362
+      "percent": 1.6868795536602823
     },
     {
       "name": "ShaderLab",
@@ -82,7 +82,7 @@
       "comments": 732,
       "blanks": 2499,
       "files": 23,
-      "percent": 1.570847424398373
+      "percent": 1.5693610941890292
     },
     {
       "name": "C++",
@@ -90,7 +90,7 @@
       "comments": 1487,
       "blanks": 1933,
       "files": 88,
-      "percent": 1.4772914017834748
+      "percent": 1.4758935939477993
     },
     {
       "name": "TypeScript",
@@ -98,7 +98,7 @@
       "comments": 927,
       "blanks": 834,
       "files": 94,
-      "percent": 1.400745565098558
+      "percent": 1.3994201846595204
     },
     {
       "name": "C Header",
@@ -106,7 +106,7 @@
       "comments": 3264,
       "blanks": 2236,
       "files": 122,
-      "percent": 0.9029813954695244
+      "percent": 0.9021269977057976
     },
     {
       "name": "XML",
@@ -114,7 +114,7 @@
       "comments": 105,
       "blanks": 25,
       "files": 133,
-      "percent": 0.7421053997249539
+      "percent": 0.7414032222524659
     },
     {
       "name": "C#",
@@ -122,7 +122,7 @@
       "comments": 1429,
       "blanks": 1126,
       "files": 52,
-      "percent": 0.7212030526076039
+      "percent": 0.720520652861128
     },
     {
       "name": "HTML",
@@ -130,7 +130,7 @@
       "comments": 15,
       "blanks": 207,
       "files": 29,
-      "percent": 0.6743529642411294
+      "percent": 0.6737148938805431
     },
     {
       "name": "SVG",
@@ -138,7 +138,7 @@
       "comments": 3,
       "blanks": 2,
       "files": 78,
-      "percent": 0.41761447999285
+      "percent": 0.4172193346669374
     },
     {
       "name": "QML",
@@ -146,7 +146,7 @@
       "comments": 112,
       "blanks": 358,
       "files": 41,
-      "percent": 0.3877745775563571
+      "percent": 0.3874076666393033
     },
     {
       "name": "Fish",
@@ -154,7 +154,7 @@
       "comments": 49,
       "blanks": 236,
       "files": 89,
-      "percent": 0.3562048257032559
+      "percent": 0.35586778597238605
     },
     {
       "name": "BASH",
@@ -162,7 +162,7 @@
       "comments": 354,
       "blanks": 233,
       "files": 19,
-      "percent": 0.2855693078584176
+      "percent": 0.28529910320165797
     },
     {
       "name": "SQL",
@@ -170,7 +170,7 @@
       "comments": 653,
       "blanks": 205,
       "files": 64,
-      "percent": 0.20700531352079135
+      "percent": 0.20680944583421546
     },
     {
       "name": "Arduino C++",
@@ -178,7 +178,7 @@
       "comments": 201,
       "blanks": 149,
       "files": 1,
-      "percent": 0.1303153227178241
+      "percent": 0.13019201882599635
     },
     {
       "name": "Java",
@@ -186,7 +186,7 @@
       "comments": 62,
       "blanks": 72,
       "files": 4,
-      "percent": 0.10552081441310535
+      "percent": 0.10542097099627137
     },
     {
       "name": "TSX",
@@ -194,7 +194,7 @@
       "comments": 28,
       "blanks": 38,
       "files": 5,
-      "percent": 0.07856399433762624
+      "percent": 0.07848965736744248
     },
     {
       "name": "Zsh",
@@ -202,7 +202,7 @@
       "comments": 1120,
       "blanks": 175,
       "files": 1,
-      "percent": 0.06486935312281067
+      "percent": 0.06480797397311766
     },
     {
       "name": "PowerShell",
@@ -210,7 +210,7 @@
       "comments": 67,
       "blanks": 41,
       "files": 4,
-      "percent": 0.06227457899789823
+      "percent": 0.06221565501419294
     },
     {
       "name": "Pacman's makepkg",
@@ -218,7 +218,7 @@
       "comments": 57,
       "blanks": 34,
       "files": 7,
-      "percent": 0.04512023894986608
+      "percent": 0.04507754634130184
     },
     {
       "name": "Forge Config",
@@ -226,7 +226,7 @@
       "comments": 19,
       "blanks": 47,
       "files": 9,
-      "percent": 0.04079561540834537
+      "percent": 0.04075701474309399
     },
     {
       "name": "Rusty Object Notation",
@@ -234,7 +234,7 @@
       "comments": 13,
       "blanks": 0,
       "files": 4,
-      "percent": 0.03920992010978777
+      "percent": 0.039172819823751114
     },
     {
       "name": "Kotlin",
@@ -242,7 +242,7 @@
       "comments": 23,
       "blanks": 42,
       "files": 8,
-      "percent": 0.03272298479750671
+      "percent": 0.03269202242643935
     },
     {
       "name": "CMake",
@@ -250,7 +250,7 @@
       "comments": 58,
       "blanks": 43,
       "files": 4,
-      "percent": 0.02407373771446529
+      "percent": 0.024050959230023664
     },
     {
       "name": "Batch",
@@ -258,7 +258,7 @@
       "comments": 38,
       "blanks": 31,
       "files": 7,
-      "percent": 0.019893268290995268
+      "percent": 0.01987444535175608
     },
     {
       "name": "HLSL",
@@ -266,7 +266,7 @@
       "comments": 18,
       "blanks": 30,
       "files": 1,
-      "percent": 0.018740035346589745
+      "percent": 0.01872230359223399
     },
     {
       "name": "Templ",
@@ -274,7 +274,7 @@
       "comments": 0,
       "blanks": 6,
       "files": 2,
-      "percent": 0.011388175326004538
+      "percent": 0.011377399875280653
     },
     {
       "name": "Makefile",
@@ -282,7 +282,7 @@
       "comments": 3,
       "blanks": 19,
       "files": 2,
-      "percent": 0.0089375553191428
+      "percent": 0.00892909863629621
     },
     {
       "name": "INI",
@@ -290,7 +290,7 @@
       "comments": 1,
       "blanks": 6,
       "files": 3,
-      "percent": 0.006919397666433137
+      "percent": 0.006912850557132549
     },
     {
       "name": "Dockerfile",
@@ -298,7 +298,7 @@
       "comments": 2,
       "blanks": 1,
       "files": 2,
-      "percent": 0.002883082361013807
+      "percent": 0.0028803543988052288
     },
     {
       "name": "Prolog",
@@ -306,7 +306,7 @@
       "comments": 0,
       "blanks": 0,
       "files": 1,
-      "percent": 0.00014415411805069033
+      "percent": 0.00014401771994026143
     }
   ]
 }
