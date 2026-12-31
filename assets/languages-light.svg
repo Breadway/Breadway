@@ -5,31 +5,31 @@
 </style>
 <rect x="0.5" y="0.5" width="494" height="338" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <text x="24" y="34" font-size="15" font-weight="600" fill="#1f2328">Code by language</text>
-<text x="471" y="34" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end" class="num">903,690 LOC</text>
+<text x="471" y="34" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end" class="num">914,997 LOC</text>
 <line x1="24" y1="46" x2="471" y2="46" stroke="#d8dee4"/>
 <circle cx="28" cy="62" r="4.5" fill="#dea584"/>
 <text x="40" y="66" font-size="13" fill="#1f2328">Rust</text>
 <rect x="200" y="56" width="170" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="200" y="56" width="104.2" height="7" rx="3.5" fill="#dea584"/>
-<text x="413" y="66" font-size="12" fill="#656d76" text-anchor="end" class="num">554,072</text>
-<text x="471" y="66" font-size="12" fill="#1f2328" text-anchor="end" class="num">61.3%</text>
+<rect x="200" y="56" width="104.1" height="7" rx="3.5" fill="#dea584"/>
+<text x="413" y="66" font-size="12" fill="#656d76" text-anchor="end" class="num">560,148</text>
+<text x="471" y="66" font-size="12" fill="#1f2328" text-anchor="end" class="num">61.2%</text>
 <circle cx="28" cy="89" r="4.5" fill="#3572a5"/>
 <text x="40" y="93" font-size="13" fill="#1f2328">Python</text>
 <rect x="200" y="83" width="170" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="200" y="83" width="17.0" height="7" rx="3.5" fill="#3572a5"/>
-<text x="413" y="93" font-size="12" fill="#656d76" text-anchor="end" class="num">90,549</text>
+<rect x="200" y="83" width="17.1" height="7" rx="3.5" fill="#3572a5"/>
+<text x="413" y="93" font-size="12" fill="#656d76" text-anchor="end" class="num">91,769</text>
 <text x="471" y="93" font-size="12" fill="#1f2328" text-anchor="end" class="num">10.0%</text>
 <circle cx="28" cy="116" r="4.5" fill="#00add8"/>
 <text x="40" y="120" font-size="13" fill="#1f2328">Go</text>
 <rect x="200" y="110" width="170" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="200" y="110" width="9.8" height="7" rx="3.5" fill="#00add8"/>
-<text x="413" y="120" font-size="12" fill="#656d76" text-anchor="end" class="num">52,107</text>
-<text x="471" y="120" font-size="12" fill="#1f2328" text-anchor="end" class="num">5.8%</text>
+<rect x="200" y="110" width="9.7" height="7" rx="3.5" fill="#00add8"/>
+<text x="413" y="120" font-size="12" fill="#656d76" text-anchor="end" class="num">52,111</text>
+<text x="471" y="120" font-size="12" fill="#1f2328" text-anchor="end" class="num">5.7%</text>
 <circle cx="28" cy="143" r="4.5" fill="#f1e05a"/>
 <text x="40" y="147" font-size="13" fill="#1f2328">JavaScript</text>
 <rect x="200" y="137" width="170" height="7" rx="3.5" fill="#eaeef2"/>
 <rect x="200" y="137" width="6.9" height="7" rx="3.5" fill="#f1e05a"/>
-<text x="413" y="147" font-size="12" fill="#656d76" text-anchor="end" class="num">36,424</text>
+<text x="413" y="147" font-size="12" fill="#656d76" text-anchor="end" class="num">36,941</text>
 <text x="471" y="147" font-size="12" fill="#1f2328" text-anchor="end" class="num">4.0%</text>
 <circle cx="28" cy="170" r="4.5" fill="#00b4ab"/>
 <text x="40" y="174" font-size="13" fill="#1f2328">Dart</text>
@@ -41,27 +41,27 @@
 <text x="40" y="201" font-size="13" fill="#1f2328">Slint</text>
 <rect x="200" y="191" width="170" height="7" rx="3.5" fill="#eaeef2"/>
 <rect x="200" y="191" width="3.9" height="7" rx="3.5" fill="#a371f7"/>
-<text x="413" y="201" font-size="12" fill="#656d76" text-anchor="end" class="num">20,523</text>
+<text x="413" y="201" font-size="12" fill="#656d76" text-anchor="end" class="num">21,138</text>
 <text x="471" y="201" font-size="12" fill="#1f2328" text-anchor="end" class="num">2.3%</text>
 <circle cx="28" cy="224" r="4.5" fill="#000080"/>
 <text x="40" y="228" font-size="13" fill="#1f2328">Lua</text>
 <rect x="200" y="218" width="170" height="7" rx="3.5" fill="#eaeef2"/>
 <rect x="200" y="218" width="3.2" height="7" rx="3.5" fill="#000080"/>
-<text x="413" y="228" font-size="12" fill="#656d76" text-anchor="end" class="num">17,152</text>
+<text x="413" y="228" font-size="12" fill="#656d76" text-anchor="end" class="num">17,171</text>
 <text x="471" y="228" font-size="12" fill="#1f2328" text-anchor="end" class="num">1.9%</text>
-<circle cx="28" cy="251" r="4.5" fill="#89e051"/>
-<text x="40" y="255" font-size="13" fill="#1f2328">Shell</text>
+<circle cx="28" cy="251" r="4.5" fill="#563d7c"/>
+<text x="40" y="255" font-size="13" fill="#1f2328">CSS</text>
 <rect x="200" y="245" width="170" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="200" y="245" width="3.0" height="7" rx="3.5" fill="#89e051"/>
-<text x="413" y="255" font-size="12" fill="#656d76" text-anchor="end" class="num">12,725</text>
-<text x="471" y="255" font-size="12" fill="#1f2328" text-anchor="end" class="num">1.4%</text>
+<rect x="200" y="245" width="3.0" height="7" rx="3.5" fill="#563d7c"/>
+<text x="413" y="255" font-size="12" fill="#656d76" text-anchor="end" class="num">15,007</text>
+<text x="471" y="255" font-size="12" fill="#1f2328" text-anchor="end" class="num">1.6%</text>
 <circle cx="28" cy="278" r="4.5" fill="#656d76"/>
-<text x="40" y="282" font-size="13" fill="#1f2328">Other (32 langs)</text>
+<text x="40" y="282" font-size="13" fill="#1f2328">Other (33 langs)</text>
 <rect x="200" y="272" width="170" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="200" y="272" width="17.5" height="7" rx="3.5" fill="#656d76"/>
-<text x="413" y="282" font-size="12" fill="#656d76" text-anchor="end" class="num">92,945</text>
-<text x="471" y="282" font-size="12" fill="#1f2328" text-anchor="end" class="num">10.3%</text>
+<rect x="200" y="272" width="17.4" height="7" rx="3.5" fill="#656d76"/>
+<text x="413" y="282" font-size="12" fill="#656d76" text-anchor="end" class="num">93,519</text>
+<text x="471" y="282" font-size="12" fill="#1f2328" text-anchor="end" class="num">10.2%</text>
 <line x1="24" y1="301" x2="471" y2="301" stroke="#d8dee4"/>
-<text x="24" y="319" font-size="11" fill="#656d76">82 repositories &#183; 40 languages &#183; source code only</text>
-<text x="471" y="319" font-size="11" fill="#656d76" text-anchor="end">updated 2026-12-30 11:49 UTC</text>
+<text x="24" y="319" font-size="11" fill="#656d76">82 repositories &#183; 41 languages &#183; source code only</text>
+<text x="471" y="319" font-size="11" fill="#656d76" text-anchor="end">updated 2026-12-31 12:14 UTC</text>
 </svg>
