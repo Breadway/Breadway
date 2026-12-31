@@ -32,3 +32,9 @@
 </p>
 
 <sub>Rebuilt by <a href=".github/workflows/loc.yml">.github/workflows/loc.yml</a>.</sub>
+
+## License
+
+The project is licensed under the MIT License; see [LICENSE](LICENSE).
+
+Third-party components and their licences are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
