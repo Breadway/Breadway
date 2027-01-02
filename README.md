@@ -19,4 +19,4 @@ The [Bread ecosystem](https://github.com/Breadway/bread-ecosystem) lists the res
 
 ---
 
-[Language breakdown](assets/languages-light.svg) · [MIT licence](LICENSE) · [Third-party licences](THIRD_PARTY.md)
+[Language breakdown](assets/languages-dark.svg) · [MIT licence](LICENSE) · [Third-party licences](THIRD_PARTY.md)
